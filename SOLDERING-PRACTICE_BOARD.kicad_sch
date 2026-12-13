@@ -1,0 +1,534 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid 70726223-f0ac-45e6-a7be-b3d6d5237c97)(paper "A4")
+(title_block(title "Soldering practice  /  CR2032")(rev "1.0"))
+(lib_symbols
+
+	(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "CH224-2032LF:CH224-2032LF" (pin_numbers hide) (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
+ (property "Reference" "BT" (at 3.81 1.27 0) (effects (font (size 1.27 1.27)) (justify left) ))
+ (property "Value" "CH224-2032LF" (at 3.81 -1.27 0) (effects (font (size 1.27 1.27)) (justify left) ))
+ (property "Footprint" "CH224-2032LF:CH224-2032LF" (at 3.81 -3.81 0) (effects (font (size 1.27 1.27)) (justify left) hide))
+ (property "Datasheet" "${KIPRJMOD}/datasheets/CH224-2032LF.pdf" (at 3.81 -6.35 0) (effects (font (size 1.27 1.27)) (justify left) hide))
+ (property "Description" "CR2032 coin cell holder, through hole" (at 3.81 -8.89 0) (effects (font (size 1.27 1.27)) (justify left) hide))
+ (symbol "CH224-2032LF_0_1"
+ (polyline (pts (xy -2.54 0.635)(xy 2.54 0.635)) (stroke (width 0.254)(type default))(fill (type none)))
+ (polyline (pts (xy -1.27 -0.635)(xy 1.27 -0.635)) (stroke (width 0.635)(type default))(fill (type none)))
+ (polyline (pts (xy -2.54 1.905)(xy -1.27 1.905)) (stroke (width 0.2)(type default))(fill (type none)))
+ (polyline (pts (xy -1.905 1.27)(xy -1.905 2.54)) (stroke (width 0.2)(type default))(fill (type none)))
+ ) (symbol "CH224-2032LF_1_1"
+ (pin passive line (at 0 5.08 270)(length 4.445)(name "+" (effects (font (size 1 1))))(number "1" (effects (font (size 1 1)))))
+ (pin passive line (at 0 -5.08 90)(length 4.445)(name "-" (effects (font (size 1 1))))(number "2" (effects (font (size 1 1)))))
+))(symbol "TVAF06-A020B-R:TVAF06-A020B-R" (pin_names (offset 0) hide)(in_bom yes)(on_board yes)
+(property "Reference" "SW" (at 0 5.08 0)(effects(font(size 1.27 1.27))))
+(property "Value" "TVAF06-A020B-R" (at 0 2.54 0)(effects(font(size 1.27 1.27))))
+(property "Footprint" "TVAF06-A020B-R:TVAF06-A020B-R" (at 0 -5.08 0)(effects(font(size 1.27 1.27)) hide))
+(property "Datasheet" "${KIPRJMOD}/datasheets/tvaf06-a020b-r.pdf" (at 0 -7.62 0)(effects(font(size 1.27 1.27)) hide))
+(property "Description" "SPST-NO momentary tactile switch, 12 VDC 50 mA, 180 gf" (at 0 -10.16 0)(effects(font(size 1.27 1.27)) hide))
+(symbol "TVAF06-A020B-R_0_1"
+(circle(center -2.032 0)(radius 0.508)(stroke(width 0.254)(type default))(fill(type none)))
+(circle(center 2.032 0)(radius 0.508)(stroke(width 0.254)(type default))(fill(type none)))
+(polyline(pts(xy -2.54 1.016)(xy 2.54 1.016))(stroke(width 0.254)(type default))(fill(type none)))
+(polyline(pts(xy 0 1.016)(xy 0 1.778))(stroke(width 0.254)(type default))(fill(type none)))
+)(symbol "TVAF06-A020B-R_1_1"
+(pin passive line(at -5.08 0 0)(length 2.54)(name "~"(effects(font(size 1 1))))(number "1"(effects(font(size 1 1)))))
+(pin passive line(at 5.08 0 180)(length 2.54)(name "~"(effects(font(size 1 1))))(number "2"(effects(font(size 1 1)))))
+)))
+(text "SOLDERING PRACTICE   /   CR2032"(exclude_from_sim no)(at 25.4 50.8 0)(effects(font(size 3 3)(bold yes))(justify left bottom))(uuid c72238b0-1e84-50bb-b022-fbb234b6e004))
+(text "Hold SW1 to test all eight branches.   R1-R8 = 2.2 kOhm"(exclude_from_sim no)(at 25.4 58.42 0)(effects(font(size 1.6 1.6)(bold yes))(justify left bottom))(uuid 6dba739e-156a-5745-b23e-7fcfff5bfec7))
+(text "POWER"(exclude_from_sim no)(at 25.4 73.66 0)(effects(font(size 1.6 1.6)(bold yes))(justify left bottom))(uuid c9d6ac14-7573-5604-8179-6d4461beeae3))
+(text "01    YELLOW   /   1005 mm   (0402)"(exclude_from_sim no)(at 76.2 73.66 0)(effects(font(size 1.6 1.6)(bold yes))(justify left bottom))(uuid b265c207-f2f4-5ecb-a9de-0bd99161e8bc))
+(text "02    RED   /   0603 mm   (0201)"(exclude_from_sim no)(at 177.8 73.66 0)(effects(font(size 1.6 1.6)(bold yes))(justify left bottom))(uuid 464e66fa-9109-5ab0-b25a-460838d06272))
+(symbol(lib_id "CH224-2032LF:CH224-2032LF")(at 30.48 110.49 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid f563f50a-0505-5606-92de-6fb1a89c1bc0)
+(property "Reference" "BT1"(at 34.29 109.22 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "CH224-2032LF"(at 34.29 111.76 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "CH224-2032LF:CH224-2032LF"(at 34.29 114.3 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" "${KIPRJMOD}/datasheets/CH224-2032LF.pdf"(at 34.29 116.84 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid c93976e6-2d50-56fb-a054-242f987bfe3b))(pin "2"(uuid 8b5ac2d3-c4bc-5dbd-ba9a-f96ded4c5202))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "BT1")(unit 1)))))
+(symbol(lib_id "TVAF06-A020B-R:TVAF06-A020B-R")(at 55.88 86.36 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid d00df98d-3a9c-5b4c-8595-20ef6c1ceccc)
+(property "Reference" "SW1"(at 55.88 80.01 0)(effects(font(size 1.27 1.27))))
+(property "Value" "TVAF06-A020B-R"(at 55.88 82.55000000000001 0)(effects(font(size 1.27 1.27))))
+(property "Footprint" "TVAF06-A020B-R:TVAF06-A020B-R"(at 55.88 85.09 0)(effects(font(size 1.27 1.27))(hide yes)))
+(property "Datasheet" "${KIPRJMOD}/datasheets/tvaf06-a020b-r.pdf"(at 55.88 87.63000000000001 0)(effects(font(size 1.27 1.27))(hide yes)))
+(pin "1"(uuid b2faee59-0e90-5097-b6bc-aa61cb020574))(pin "2"(uuid 8b33328b-3808-5f76-995c-dd9f09055485))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "SW1")(unit 1)))))
+(wire(pts(xy 30.48 105.41)(xy 30.48 86.36))(stroke(width 0)(type default))(uuid 62e24e08-50d9-512a-a1bb-c6dbef03ceb8))
+(wire(pts(xy 30.48 86.36)(xy 50.8 86.36))(stroke(width 0)(type default))(uuid bdc09586-a097-53a0-8396-e2bf58ebc2b0))
+(wire(pts(xy 30.48 115.57)(xy 30.48 134.62))(stroke(width 0)(type default))(uuid 60d78416-b625-52e4-8233-52cfcd4b7ac1))
+(label "BAT+"(at 33.02 86.36 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid d78c8e22-6668-5186-a6a4-398caa996228))
+(label "VLED"(at 63.5 86.36 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid d83f5a20-86be-5ddf-b1d6-9f928a78f5ec))
+(label "GND"(at 33.02 134.62 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid 1f568317-b951-5e2a-aff6-8c9b909848f1))
+(symbol(lib_id "Device:R")(at 76.2 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid a7acb1da-583f-5674-b024-092163f00845)
+(property "Reference" "R1"(at 80.01 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 80.01 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"(at 80.01 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 80.01 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid a3799867-5e87-53ec-9522-d0640388906b))(pin "2"(uuid 238ab6b1-3685-5b5b-9dc0-3578f91c8635))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R1")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 76.2 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 204ec2a1-b25c-5c02-91d6-660d4e72a008)
+(property "Reference" "D1"(at 80.01 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSY50402C1C"(at 80.01 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"(at 80.01 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0402C1C.pdf"(at 80.01 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid b95472ee-55fb-57ca-b6e1-9cdbc972cb57))(pin "2"(uuid ff54980f-7c09-5781-a52d-d52dfb9e779d))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D1")(unit 1)))))
+(wire(pts(xy 76.2 86.36)(xy 76.2 95.25))(stroke(width 0)(type default))(uuid b002d2a3-0909-5d8e-bb39-4423a240d867))
+(wire(pts(xy 76.2 102.87)(xy 76.2 116.84))(stroke(width 0)(type default))(uuid becbe163-7394-55ef-9108-7fdce44b9848))
+(wire(pts(xy 76.2 124.46)(xy 76.2 134.62))(stroke(width 0)(type default))(uuid 4211b87e-791a-51be-a4e2-728c5a08015b))
+(wire(pts(xy 60.96 86.36)(xy 76.2 86.36))(stroke(width 0)(type default))(uuid 2d459c9f-9d25-5cc8-85be-c6541ad0e4e6))
+(junction(at 76.2 86.36)(diameter 0)(color 0 0 0 0)(uuid 6ce87751-9339-5147-addb-5769e6ed096f))(wire(pts(xy 30.48 134.62)(xy 76.2 134.62))(stroke(width 0)(type default))(uuid d67f5215-5cdd-552c-a982-c51c4bc19064))
+(junction(at 76.2 134.62)(diameter 0)(color 0 0 0 0)(uuid cc59b521-3657-5140-a671-78adb73e4f85))(symbol(lib_id "Device:R")(at 99.06 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid c68ed5c6-828d-5b27-86ae-d0dd844be2a4)
+(property "Reference" "R2"(at 102.87 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 102.87 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"(at 102.87 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 102.87 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid acdab3d0-84b9-59a5-82d9-c6689d5493e8))(pin "2"(uuid d37973e1-b0d1-5175-a4be-dffafeef5448))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R2")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 99.06 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 03129608-6d91-5f4b-b78d-2b2c48bd998c)
+(property "Reference" "D2"(at 102.87 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSY50402C1C"(at 102.87 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"(at 102.87 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0402C1C.pdf"(at 102.87 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid f0119f1f-ebe5-52f2-958d-175a03404ccd))(pin "2"(uuid b0c09f95-b644-52d0-a817-683dff4dd4ff))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D2")(unit 1)))))
+(wire(pts(xy 99.06 86.36)(xy 99.06 95.25))(stroke(width 0)(type default))(uuid 653279e4-31d6-5c94-be07-197362d255a4))
+(wire(pts(xy 99.06 102.87)(xy 99.06 116.84))(stroke(width 0)(type default))(uuid 052a4e21-7fa4-590a-ada6-9908292dfed3))
+(wire(pts(xy 99.06 124.46)(xy 99.06 134.62))(stroke(width 0)(type default))(uuid d5b79e46-95a8-5e8b-9b33-a415a34c6715))
+(wire(pts(xy 76.2 86.36)(xy 99.06 86.36))(stroke(width 0)(type default))(uuid d6752865-9abc-56b7-aa8c-68109c1f0594))
+(junction(at 99.06 86.36)(diameter 0)(color 0 0 0 0)(uuid e361cf65-ddbc-50d0-9bf0-1c0010e3c7c0))(wire(pts(xy 76.2 134.62)(xy 99.06 134.62))(stroke(width 0)(type default))(uuid 38df6831-2ea2-5c7c-ab0d-6546539d8964))
+(junction(at 99.06 134.62)(diameter 0)(color 0 0 0 0)(uuid 1c5a2c75-e2d3-5202-b9a0-0d13be118cd9))(symbol(lib_id "Device:R")(at 121.92 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 26149ab6-a6c7-5367-833c-60042905111e)
+(property "Reference" "R3"(at 125.73 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 125.73 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"(at 125.73 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 125.73 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid 722ca3d7-6345-5774-9543-c678848f8ecb))(pin "2"(uuid d988c33a-a470-55ac-8f44-6de7be11eb5f))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R3")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 121.92 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 5bfc0e7f-9750-50b2-ba50-fa2ec35901bb)
+(property "Reference" "D3"(at 125.73 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSY50402C1C"(at 125.73 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"(at 125.73 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0402C1C.pdf"(at 125.73 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid 72a53549-2f9b-5920-9852-ad31fe373ea7))(pin "2"(uuid 78f767b0-c229-5eff-bf52-4be1e32c4ebd))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D3")(unit 1)))))
+(wire(pts(xy 121.92 86.36)(xy 121.92 95.25))(stroke(width 0)(type default))(uuid f5793567-5ec4-5fce-b343-90dff579b7ef))
+(wire(pts(xy 121.92 102.87)(xy 121.92 116.84))(stroke(width 0)(type default))(uuid 8ba97c3f-7537-5068-b577-70be496bcdfb))
+(wire(pts(xy 121.92 124.46)(xy 121.92 134.62))(stroke(width 0)(type default))(uuid 6ef6906a-e3aa-5324-baea-8031081da8f9))
+(wire(pts(xy 99.06 86.36)(xy 121.92 86.36))(stroke(width 0)(type default))(uuid 9322b7c4-01c0-522e-9989-3bd3983aee90))
+(junction(at 121.92 86.36)(diameter 0)(color 0 0 0 0)(uuid 65687ea7-1443-5db1-b438-c1881f5fdaf7))(wire(pts(xy 99.06 134.62)(xy 121.92 134.62))(stroke(width 0)(type default))(uuid 2aae7999-af10-59a9-978c-9d77eb9a2790))
+(junction(at 121.92 134.62)(diameter 0)(color 0 0 0 0)(uuid 1d0cab07-1f43-5878-9931-98c66f80856a))(symbol(lib_id "Device:R")(at 144.78 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 117b4778-0415-5d77-b340-ca77664715bc)
+(property "Reference" "R4"(at 148.59 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 148.59 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"(at 148.59 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 148.59 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid 177e5c0b-86c8-547f-8539-4cafaddd5a4c))(pin "2"(uuid 067213a1-1c7e-598d-9b76-c9431534d906))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R4")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 144.78 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 460b01e5-9331-5a63-99a6-4765f79d649f)
+(property "Reference" "D4"(at 148.59 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSY50402C1C"(at 148.59 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"(at 148.59 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0402C1C.pdf"(at 148.59 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid 59380872-e377-5f08-9ea1-ff264c915828))(pin "2"(uuid 0cb352aa-b516-5c93-a2c7-aaab4508b32d))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D4")(unit 1)))))
+(wire(pts(xy 144.78 86.36)(xy 144.78 95.25))(stroke(width 0)(type default))(uuid 20161ce9-f82c-5656-bd10-9c3feba0ea11))
+(wire(pts(xy 144.78 102.87)(xy 144.78 116.84))(stroke(width 0)(type default))(uuid b7189063-3bda-56e0-bd66-4bb2f9b49134))
+(wire(pts(xy 144.78 124.46)(xy 144.78 134.62))(stroke(width 0)(type default))(uuid c86ec5f3-4eaa-5a91-b14b-622c6d6c1152))
+(wire(pts(xy 121.92 86.36)(xy 144.78 86.36))(stroke(width 0)(type default))(uuid ba58f04b-76e5-5085-9d8d-6f94fbc75586))
+(junction(at 144.78 86.36)(diameter 0)(color 0 0 0 0)(uuid 373c5048-a386-5d2a-a79d-814e48d34693))(wire(pts(xy 121.92 134.62)(xy 144.78 134.62))(stroke(width 0)(type default))(uuid b7cbc58a-7de1-51d5-88e0-618469ec4470))
+(junction(at 144.78 134.62)(diameter 0)(color 0 0 0 0)(uuid edd0a807-54d9-5ae4-bd5b-e6e2a9910a24))(symbol(lib_id "Device:R")(at 177.8 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 4a9ec806-bf01-5bb0-bcc6-bebea343768b)
+(property "Reference" "R5"(at 181.61 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 181.61 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 181.61 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 181.61 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid df0fd3ff-9550-5ec2-bb2d-6a2de9ef68e6))(pin "2"(uuid 10b48944-7f2d-5924-902e-1109d86e0569))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R5")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 177.8 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 75008fb1-97f9-5a11-874f-caaa5bc2b206)
+(property "Reference" "D5"(at 181.61 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSR50201C1E"(at 181.61 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 181.61 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0201C1E.pdf"(at 181.61 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid 390a550a-7ac1-519f-9dd5-57347332c43d))(pin "2"(uuid 9b8ae9fc-d082-5c60-a8e7-96ad29562ec9))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D5")(unit 1)))))
+(wire(pts(xy 177.8 86.36)(xy 177.8 95.25))(stroke(width 0)(type default))(uuid 7917b138-bea9-5889-bd1d-bf7eff60872a))
+(wire(pts(xy 177.8 102.87)(xy 177.8 116.84))(stroke(width 0)(type default))(uuid 04e00106-4c61-5f5f-bba8-52d44ff64b06))
+(wire(pts(xy 177.8 124.46)(xy 177.8 134.62))(stroke(width 0)(type default))(uuid 970cdc10-903e-5369-a6e1-0fab03cd2e6f))
+(wire(pts(xy 144.78 86.36)(xy 177.8 86.36))(stroke(width 0)(type default))(uuid 77fd906e-031b-5250-a8ca-dfb30e5b5f1a))
+(junction(at 177.8 86.36)(diameter 0)(color 0 0 0 0)(uuid cd1b2a29-127d-5984-a80e-c1d188657059))(wire(pts(xy 144.78 134.62)(xy 177.8 134.62))(stroke(width 0)(type default))(uuid f27190b2-cde8-5348-8092-8b1ed6e2e0e8))
+(junction(at 177.8 134.62)(diameter 0)(color 0 0 0 0)(uuid 69e26d0e-80f9-57ba-90b3-15cfbf79509a))(symbol(lib_id "Device:R")(at 200.66 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 5beb456c-8565-50b8-b61f-4d12ba4db2ab)
+(property "Reference" "R6"(at 204.47 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 204.47 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 204.47 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 204.47 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid 9cffbb99-5252-5bc3-980d-566bdf664128))(pin "2"(uuid bf780c72-289e-59cb-b749-63afb5c20a5f))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R6")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 200.66 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 2d8f0940-f906-5893-999a-b0d74b1f3d29)
+(property "Reference" "D6"(at 204.47 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSR50201C1E"(at 204.47 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 204.47 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0201C1E.pdf"(at 204.47 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid 5c816958-d38f-52c5-b2e1-f00b5d075f64))(pin "2"(uuid dcfb84df-c14a-5f10-bbab-c8a89fe42693))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D6")(unit 1)))))
+(wire(pts(xy 200.66 86.36)(xy 200.66 95.25))(stroke(width 0)(type default))(uuid cf13a311-bcd5-5d03-af9d-a1a0dd81613b))
+(wire(pts(xy 200.66 102.87)(xy 200.66 116.84))(stroke(width 0)(type default))(uuid 7955dbbc-a0fb-5e2e-ac5f-fb7ae9422a2d))
+(wire(pts(xy 200.66 124.46)(xy 200.66 134.62))(stroke(width 0)(type default))(uuid 583819b9-274c-55b4-b8bd-19613e55d9d8))
+(wire(pts(xy 177.8 86.36)(xy 200.66 86.36))(stroke(width 0)(type default))(uuid 75decdce-10da-5f57-ba56-07e10a66509c))
+(junction(at 200.66 86.36)(diameter 0)(color 0 0 0 0)(uuid 791427ed-599a-571b-9499-a8dd186b7545))(wire(pts(xy 177.8 134.62)(xy 200.66 134.62))(stroke(width 0)(type default))(uuid 5383e2d3-4a8f-5fde-9da3-9695399190d0))
+(junction(at 200.66 134.62)(diameter 0)(color 0 0 0 0)(uuid e6b19af2-48bf-5814-9077-ece02a8b08e7))(symbol(lib_id "Device:R")(at 223.52 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 243adbb9-6c55-52b4-80a5-4e76e85eebb4)
+(property "Reference" "R7"(at 227.33 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 227.33 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 227.33 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 227.33 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid 2532d21e-c4db-50ac-9139-59c06fc26525))(pin "2"(uuid f1dc09b8-79b0-5873-a613-677a0b105c1a))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R7")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 223.52 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 6589d006-8df5-5cea-880e-ba00d7cc253e)
+(property "Reference" "D7"(at 227.33 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSR50201C1E"(at 227.33 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 227.33 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0201C1E.pdf"(at 227.33 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid b5b8b20c-654e-5a72-9a84-d1abec60e268))(pin "2"(uuid 06f8c260-7dea-5259-97b1-e73704df9745))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D7")(unit 1)))))
+(wire(pts(xy 223.52 86.36)(xy 223.52 95.25))(stroke(width 0)(type default))(uuid b3e70f25-7f4e-5395-a750-9a35c58cb052))
+(wire(pts(xy 223.52 102.87)(xy 223.52 116.84))(stroke(width 0)(type default))(uuid ec97b654-8e63-5302-a3ad-4b3166ab3ade))
+(wire(pts(xy 223.52 124.46)(xy 223.52 134.62))(stroke(width 0)(type default))(uuid c026e29e-2b87-50a4-9002-f805cf3039bc))
+(wire(pts(xy 200.66 86.36)(xy 223.52 86.36))(stroke(width 0)(type default))(uuid 4587aaff-64bb-5c76-8c1f-2305691ceca7))
+(junction(at 223.52 86.36)(diameter 0)(color 0 0 0 0)(uuid 5aeecb0f-b5ba-5171-8cba-bb96fc6e1014))(wire(pts(xy 200.66 134.62)(xy 223.52 134.62))(stroke(width 0)(type default))(uuid 3167141e-792b-5e29-9e43-3b6b90dc89f4))
+(junction(at 223.52 134.62)(diameter 0)(color 0 0 0 0)(uuid 25fd8b66-3e7a-5ef7-8130-33d4fcc6f826))(symbol(lib_id "Device:R")(at 246.38 99.06 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 3bd6ce95-26ac-5f4b-a6d3-d3c1af31a69d)
+(property "Reference" "R8"(at 250.19 97.79 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Value" "2.2k"(at 250.19 100.33000000000001 0)(effects(font(size 1.27 1.27))(justify left)))
+(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 250.19 102.87 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(property "Datasheet" ""(at 250.19 105.41000000000001 0)(effects(font(size 1.27 1.27))(justify left)(hide yes)))
+(pin "1"(uuid 1a47cd58-3c49-57fb-8237-6b783b77ce86))(pin "2"(uuid bc2806bd-5352-5184-af3a-2aabd3ed7104))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "R8")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 246.38 120.65 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid 6b42bf9d-8b22-5d6a-ace2-96385ba75145)
+(property "Reference" "D8"(at 250.19 119.38000000000001 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Value" "OSR50201C1E"(at 250.19 121.92000000000002 90)(effects(font(size 1.27 1.27))(justify right)))
+(property "Footprint" "LED_SMD:LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder"(at 250.19 124.46000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(property "Datasheet" "https://akizukidenshi.com/goodsaffix/OSXX0201C1E.pdf"(at 250.19 127.00000000000001 90)(effects(font(size 1.27 1.27))(justify right)(hide yes)))
+(pin "1"(uuid b5cc1bf7-0327-5967-95db-606ca23edc24))(pin "2"(uuid 3373dec4-a56e-551b-87e7-afda50bc05d8))(instances(project "SOLDERING-PRACTICE_BOARD"(path "/70726223-f0ac-45e6-a7be-b3d6d5237c97"(reference "D8")(unit 1)))))
+(wire(pts(xy 246.38 86.36)(xy 246.38 95.25))(stroke(width 0)(type default))(uuid 30e84865-065f-5398-98ad-9a8788bcfee6))
+(wire(pts(xy 246.38 102.87)(xy 246.38 116.84))(stroke(width 0)(type default))(uuid 99e19c02-23d4-58ee-ad00-a669a62c5b35))
+(wire(pts(xy 246.38 124.46)(xy 246.38 134.62))(stroke(width 0)(type default))(uuid 3f635285-76dc-5bba-bac8-0a5150824fa0))
+(wire(pts(xy 223.52 86.36)(xy 246.38 86.36))(stroke(width 0)(type default))(uuid 323302a7-b708-55d1-8f1d-ac5241aecd7e))
+(wire(pts(xy 223.52 134.62)(xy 246.38 134.62))(stroke(width 0)(type default))(uuid 1bec5d3a-62d2-54a9-bf47-e206a8ade83a))
+(text "ASSEMBLY   /   BT1 on reverse.  Fit CR2032 positive face out.  All LED cathodes face right on the PCB."(exclude_from_sim no)(at 25.4 151.13 0)(effects(font(size 1.4 1.4)(bold yes))(justify left bottom))(uuid ebb4aaa1-c5f6-501f-9c28-4f2e9691d672))
+(sheet_instances(path "/"(page "1")))(embedded_fonts no))
