@@ -1,0 +1,5 @@
+/datasheets/
+/.venv/
+*.kicad_prl
+*-backups/
+~*.lck
