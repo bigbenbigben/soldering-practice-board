@@ -1,3 +1,4 @@
 (sym_lib_table (version 7)
  (lib (name "CH224-2032LF")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/CH224-2032LF.kicad_sym")(options "")(descr "CR2032 holder"))
+ (lib (name "TVAF06-A020B-R")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/TVAF06-A020B-R.kicad_sym")(options "")(descr "SPST-NO tactile switch"))
 )
